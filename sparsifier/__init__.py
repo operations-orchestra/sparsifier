@@ -11,7 +11,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from typing import Protocol
 
-from utils import Entry
+from record import Entry
 
 STATUS = "skeleton"
 ROLE = "Reduces bulk sources (readings, data-quality histograms) to status changes and pointers."
